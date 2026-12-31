@@ -1,0 +1,15 @@
+/assets/bg.*
+  Cache-Control: public, max-age=2592000, immutable
+
+/assets/app.js
+  Cache-Control: public, max-age=3600
+
+/assets/style.css
+  Cache-Control: public, max-age=3600
+
+/mirrors.json
+  Cache-Control: public, max-age=300
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
