@@ -28,8 +28,8 @@ body {
   position: fixed;
   inset: 0;
   z-index: -1;
-  background: var(--paper) url("/assets/bg.webp") no-repeat right 6vw center / auto 96vh;
-  background-image: url("/assets/bg.webp");
+  background: var(--paper) url("/assets/.trashed-1801312347-bg.webp") no-repeat right 6vw center / auto 96vh;
+  background-image: url("/assets/.trashed-1801312347-bg.webp");
 }
 
 .panel {
